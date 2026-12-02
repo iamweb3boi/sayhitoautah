@@ -160,6 +160,17 @@ a {
     font-size: 14px;
 }
 
+.skill-group {
+    margin-top: 35px;
+}
+
+.skill-group h3 {
+    color: var(--text);
+    font-size: 18px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
 footer {
     text-align: center;
     padding: 35px 20px;
