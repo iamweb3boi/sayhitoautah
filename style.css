@@ -262,11 +262,38 @@ a {
     transition: 0.3s;
 }
 
-.contact-links a:hover {
-    background: var(--accent);
-    color: #08111e;
-    border-color: var(--accent);
-}
+
+<div class="contact-links">
+
+    <a href="mailto:sayhitoautah@gmail.com" class="contact-card">
+        <span class="contact-icon">✉</span>
+        <span class="contact-info">
+            <strong>Email</strong>
+            <small>sayhitoautah@gmail.com</small>
+        </span>
+        <span class="contact-arrow">↗</span>
+    </a>
+
+    <a href="https://x.com/iamweb3boi" target="_blank" rel="noopener noreferrer" class="contact-card">
+        <span class="contact-icon">𝕏</span>
+        <span class="contact-info">
+            <strong>X (Twitter)</strong>
+            <small>@iamweb3boi</small>
+        </span>
+        <span class="contact-arrow">↗</span>
+    </a>
+
+    <a href="https://github.com/iamweb3boi" target="_blank" rel="noopener noreferrer" class="contact-card">
+        <span class="contact-icon">⌘</span>
+        <span class="contact-info">
+            <strong>GitHub</strong>
+            <small>iamweb3boi</small>
+        </span>
+        <span class="contact-arrow">↗</span>
+    </a>
+
+</div>
+
 
 footer {
     text-align: center;
