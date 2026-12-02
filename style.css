@@ -379,3 +379,53 @@ footer {
     color: var(--accent);
     border-color: var(--accent);
 }
+
+/* Mobile Responsiveness */
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+        padding: 18px 15px;
+    }
+
+    .nav-links {
+        gap: 14px;
+        width: 100%;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-actions {
+        width: 100%;
+    }
+
+    .contact-btn {
+        justify-content: center;
+    }
+
+    .content-section {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .education-card {
+        padding: 20px;
+    }
+}
