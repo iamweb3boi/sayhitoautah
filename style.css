@@ -50,10 +50,15 @@ a {
     color: var(--accent);
 }
 
+
 .nav-links {
     display: flex;
-    gap: 28px;
+    gap: 22px;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
 }
+
 
 .nav-links a {
     color: var(--muted);
